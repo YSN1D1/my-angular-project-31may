@@ -1,0 +1,36 @@
+<div class="toggle">
+  <button
+    (click)="toggleDisplay()">
+    {{ display ? 'Свернуть всё' : 'Развернуть всё' }}
+  </button>
+</div>
+
+<!--<div class="select"-->
+<!--     [style.display]="display ? 'block' : 'none'">-->
+<!--  <h3>Выбор страны {{choosenCountry}}</h3>-->
+<!--  <div class="select-wrapper">-->
+<!--    <button-->
+<!--      class="select-button"-->
+<!--      *ngFor="let country of countriesToSelect()"-->
+<!--      (click)="chooseCountry(country)"-->
+<!--    >-->
+<!--      {{country}}-->
+<!--    </button>-->
+
+<!-- </div>-->
+
+<app-custom-selector
+  [title]="'Выбор Страны'"
+  [itemList]="countriesToSelect()"
+  (itemSelectedEvent)="chooseCountry($event)"
+>
+</app-custom-selector>
+
+
+
+<div class="wrapper">
+  <app-person-card
+    *ngFor="let person of showFilteredPersonsCards()"
+    [personCardData]="person">
+  </app-person-card>
+</div>

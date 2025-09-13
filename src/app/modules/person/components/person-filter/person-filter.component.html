@@ -1,0 +1,51 @@
+
+<div class="dropdown-list">
+  <app-dropdown-selector
+    [itemList] = "itemsToSelect('country')"
+    [name]="'Country'"
+    [title] = "'Выбор страны'"
+    (itemSelectedEvent)="chooseItem($event, 'country')"
+  >
+  </app-dropdown-selector>
+
+  <app-dropdown-selector
+    [itemList] = "itemsToSelect('city')"
+    [name]="'City'"
+    [title] = "'Выбор города'"
+    (itemSelectedEvent)="chooseItem($event, 'city')"
+  >
+  </app-dropdown-selector>
+
+  <app-dropdown-selector
+    [itemList] = "itemsToSelect('subscribtionStatus')"
+    [name]="'Status'"
+    [title] = "'Тип подписки'"
+    (itemSelectedEvent)="chooseItem($event, 'subscribtionStatus')"
+  >
+  </app-dropdown-selector>
+
+  <app-dropdown-selector
+    [itemList] = "itemsToSelect('economicActorStatus')"
+    [name]="'economicActorStatus'"
+    [title] = "'Род деятельности'"
+    (itemSelectedEvent)="chooseItem($event, 'economicActorStatus')"
+  >
+  </app-dropdown-selector>
+
+  <app-dropdown-selector
+    [itemList] = "itemsToSelect('familyStatus')"
+    [name]="'family'"
+    [title] = "'Семейное положение'"
+    (itemSelectedEvent)="chooseItem($event, 'familyStatus')"
+  >
+  </app-dropdown-selector>
+
+</div>
+
+<div class="wrapper">
+  <app-person-card
+  *ngFor="let person of filteredPersonList()"
+  [personCardData]="person">
+  </app-person-card>
+</div>
+

@@ -1,0 +1,48 @@
+<div class="block1">
+  <p>professions module works!</p>
+
+  <div class="name-properties">
+    {{propertiesTitle}}
+  </div>
+
+  <button class="alert-button"
+    (click)="clickAlert()">
+    click-Alert
+  </button>
+
+
+  <div class="button-class">
+
+    <button class="click-button"
+          (click)="clickProfession('Developer')">
+    method-Developer
+    </button>
+
+    <button class="click-button"
+            (click)="clickProfession('Doctor')">
+      method-Doctor
+    </button>
+
+    <button class="click-button"
+            (click)="clickProfession('Driver')">
+      method-Driver
+    </button>
+
+    <button class="click-button"
+            (click)="clickProfession('Pilot')">
+      method-Pilot
+    </button>
+  </div>
+
+    <div class="wrapper3">
+
+    <app-input-prof-comp
+    [selectProfComp]="propertiesTitle">
+    </app-input-prof-comp>
+
+    <app-output-prof-comp
+    (profOutput)="clickProfession($event)">
+    </app-output-prof-comp>
+  </div>
+
+</div>

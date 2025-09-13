@@ -1,0 +1,40 @@
+:host {
+  color: black;
+  display: block;
+  width: 90%;
+  min-height: 300px;
+  background: #7474ec;
+  padding: 16px;
+  margin: 0 auto;
+}
+.flex-wrapper{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.user{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #a80f8f;
+  border: black solid 2px;
+  padding: 10px;
+  border-radius: 20px;
+  width: fit-content;
+}
+.Business{
+  background: grey;
+}
+.Premium{
+  background: green;
+  font-weight: bold;
+}
+.Elite{
+  background: gold;
+  font-weight: bold;
+  border: #c8152a solid 5px;
+}
+
+
+

@@ -1,0 +1,24 @@
+<p>list works!</p>
+
+<div>
+  {{namesList}}
+</div>
+
+<div class="names_wrapper">
+
+  <div class="name"
+    *ngFor="let name of namesList"
+  >
+    {{name}}
+  </div>
+
+</div>
+
+<div class="cities_wrapper">
+
+  <div class="city"
+  *ngFor="let city of cityList">
+  {{city}}
+  </div>
+
+</div>

@@ -1,0 +1,32 @@
+<p>select-month works!</p>
+
+<div class="wrapper">
+
+  <div class="selected-month">
+    {{selectedMonth}}
+  </div>
+
+  <app-month-card
+  [selectedMonthInput]="selectedMonth ">
+  </app-month-card>
+
+</div>
+
+<div class="buttons">
+
+  <button class="jan"
+    (click)="selectMonth('january')">
+    JANUARY
+  </button>
+
+  <button
+    (click)="selectMonth('february')">
+    FEBRUARY
+  </button>
+
+  <button
+    (click)="selectMonth('May')"
+  >MAY
+  </button>
+
+</div>

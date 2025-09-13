@@ -1,0 +1,32 @@
+<!--<div class="select-2">-->
+<!--  <h4>Выбор города {{choosenCity}}</h4>-->
+<!--  <div class="select-wrapper-2">-->
+<!--    <button-->
+<!--    class="select-button-2"-->
+<!--    *ngFor="let city of citiesToSelect()"-->
+<!--    (click)="chooseCity(city)">-->
+<!--      {{city}}-->
+<!--    </button>-->
+<!--  </div>-->
+<!--</div>-->
+
+<app-custom-selector
+  [itemList] = "citiesToSelect()"
+  [title] = "'Выбор города'"
+  (itemSelectedEvent)="chooseCity($event)"
+>
+</app-custom-selector>
+
+<app-dropdown-selector
+  [itemList] = "citiesToSelect()"
+  [name]="'City'"
+  [title] = "'Выбор города'"
+  (itemSelectedEvent)="chooseCity($event)"
+>
+</app-dropdown-selector>
+
+<div class="wrapper-2">
+  <app-cities-card
+      *ngFor="let person of showFilteredByCity()"
+    [personCityCardData]="person"></app-cities-card>
+</div>

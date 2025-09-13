@@ -1,0 +1,50 @@
+<div class="flex-wrapper">
+
+  <div
+
+    *ngFor="let newfulluser of newfullUsersList"
+    class="user"
+    [class]="newfulluser.status">
+
+    <div
+      *ngIf="showStarForElite(newfulluser)">
+      ★ - Вы элита !!!
+    </div>
+
+    <div>Имя - {{newfulluser.name}}</div>
+    <div>Фамилия - {{newfulluser.surname}}</div>
+    <div>Возраст - {{newfulluser.age}}</div>
+    <div>Город - {{newfulluser.city}}</div>
+    <div>Компания - {{newfulluser.company}}</div>
+    <div>Статус - {{newfulluser.status}}</div>
+    <div>Семейное положение - {{newfulluser.familyStatus}}</div>
+
+    <div>
+      Зрелость {{showAgeForUsers(newfulluser)}}
+    </div>
+
+  </div>
+
+
+  <div
+    *ngFor="let user of usersList"
+    class="user"
+
+  >
+    <div>Имя - {{user.name}}</div>
+    <div>Возраст - {{user.age}}</div>
+    <div>Город - {{user.city}}</div>
+    <div>Статус - {{user.status}}</div>
+  </div>
+
+
+
+
+
+
+
+</div>
+<button>
+  newButton
+</button>
+<app-cars></app-cars>

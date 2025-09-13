@@ -1,0 +1,11 @@
+      <h4>{{title}} {{choosenItem}}</h4>
+
+      <select name="{{name}}"
+              id="{{name}}"
+              (change)="selectItem($event)"
+      >
+        <option *ngFor="let item of itemList"
+                value="{{item}}">
+            {{item}}
+        </option>
+      </select>

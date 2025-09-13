@@ -1,0 +1,11 @@
+<div class="select-2">
+  <h4> {{title}} {{choosenItem}}</h4>
+  <div class="select-wrapper-2">
+    <button
+      class="select-button-2"
+      *ngFor="let item of itemList"
+      (click)="selectItem(item)">
+      {{item}}
+    </button>
+  </div>
+</div>

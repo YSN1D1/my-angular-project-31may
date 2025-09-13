@@ -1,0 +1,19 @@
+:host{
+  display: block;
+  border: #a80f8f 2px solid;
+  border-radius: 6px;
+  padding: 8px;
+
+  select {
+    padding: 8px;
+    border: #0624d6 2px solid;
+    background: #011aa4;
+    color: white;
+  }
+  option {
+    padding: 8px;
+    background: #1ff8db;
+    color: #000000;
+  }
+
+}

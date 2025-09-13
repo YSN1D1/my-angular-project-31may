@@ -1,0 +1,36 @@
+:host{
+  display: block;
+  margin: 16px;
+  width: 95%;
+  min-height: 300px;
+  background: #15c8c8;
+}
+
+.names_wrapper{
+  display: block;
+  flex-direction: row;
+  background: white;
+}
+.name{
+  display: block;
+  background: orange;
+  width: fit-content;
+  height: fit-content;
+  padding: 12px;
+  margin: 8px;
+}
+
+.cities_wrapper{
+  display: flex;
+  flex-direction: row;
+  background: white;
+}
+
+.city{
+  display: block;
+  background: orange;
+  width: fit-content;
+  height: fit-content;
+  padding: 12px;
+  margin: 8px;
+}

@@ -1,0 +1,48 @@
+<p>take-city Input works!</p>
+
+<div class="wrapper2">
+
+<div class="anyPlace">
+  {{nameCity}}
+</div>
+  <app-select
+    [selectCityInput]="nameCity">>
+  </app-select>
+
+</div>
+
+
+
+
+
+<div class="buttons">
+  <button
+    (click)="chooseCity('Kajaani')">
+    Kajaani
+  </button>
+
+  <button
+    (click)="chooseCity('Almaty')">
+    Almaty
+  </button>
+
+  <button
+    (click)="chooseCity('Moscow')">
+    Moscow
+  </button>
+
+  <button
+    (click)="chooseCity('Jympity')">
+    Jympity
+  </button>
+
+  <button
+    (click)="chooseCity('Jympity')">
+    Karaganda
+  </button>
+
+  <button
+    (click)="chooseCity('Jympity')">
+    Temirtau
+  </button>
+</div>

@@ -1,0 +1,73 @@
+<div
+
+
+  class="person">
+
+  <div class="common-info">
+    <h3>Общая информация</h3>
+    <div class="person-field bold"><span>id :</span> {{personCardData.id}}</div>
+    <div class="person-field bold"><span>Имя :</span> {{personCardData.name}} {{personCardData.surname}}</div>
+    <div class="person-field bold"><span>Возраст :</span> {{personCardData.age}}</div>
+    <div class="person-field bold"><span>Дата рождения :</span> {{personCardData.birthDate}}</div>
+    <div class="person-field bold"><span>NickName :</span> {{personCardData.username}}</div>
+    <div class="person-field bold"><span>Почта :</span> {{personCardData.email}}</div>
+    <div class="person-field bold"><span>Телефон :</span> {{personCardData.phone}}</div>
+    <div class="person-field bold"><span>Сайт :</span> {{personCardData.website}}</div>
+    <div class="person-field bold"><span>Доход :</span> {{personCardData.income}}</div>
+
+  </div>
+
+  <div class="adress"
+  >
+    <h3>Адрессная карта</h3>
+    <div class="person-field bold"><span>Страна :</span>{{personCardData.adreess.country}}</div>
+    <div class="person-field bold"><span>Город :</span>{{personCardData.adreess.city}}</div>
+    <div class="person-field bold"><span>Улица :</span>{{personCardData.adreess.street}}</div>
+    <div class="person-field bold"><span>Квартира :</span>{{personCardData.adreess.suite}}</div>
+    <div class="person-field bold"><span>Индекс :</span>{{personCardData.adreess.zipcode}}</div>
+  </div>
+
+  <div class="work-activity">
+    <h3>Опыт работы</h3>
+    <div
+      *ngFor="let job of personCardData.workActivity"
+      class="job">
+      <div class="person-field bold"><span>Компания :</span>{{job.companyName}}</div>
+      <div class="person-field bold"><span>Слоган :</span>{{job.catchPhrase}}</div>
+      <div class="person-field bold"><span>Сфера :</span>{{job.economicSector}}</div>
+
+    </div>
+  </div>
+
+  <div class="education-card">
+    <h3>Образование</h3>
+    <div
+      *ngFor="let education of personCardData.education"
+      class="education">
+      <div class="bold"><span>Уровень : </span>{{education.level}}</div>
+      <div class="bold"><span>Название : </span>{{education.name}}</div>
+    </div>
+  </div>
+
+  <div class="status">
+    <h3>Статус личности</h3>
+    <div class="bold person-field">
+      <span>Тип :</span>{{personCardData.economicActorStatus}}
+    </div>
+  </div>
+
+  <div class="family">
+    <h3>Семейное положение</h3>
+    <div class="bold person-field">
+      <span>Статус :</span>{{personCardData.familyStatus}}
+    </div>
+  </div>
+
+  <div class="subscription">
+    <h3>Подписка</h3>
+    <div class="person-field bold">
+      <span>Вид :</span>{{personCardData.subscribtionStatus}}
+    </div>
+  </div>
+
+</div>

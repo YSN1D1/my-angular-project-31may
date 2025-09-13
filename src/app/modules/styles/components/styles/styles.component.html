@@ -1,0 +1,62 @@
+<p>styles works!</p>
+<h1
+
+    [style.color]="color"
+
+    (click)="changeColorPopup()"
+
+
+    [style.font-size]="fontSize"
+
+
+    [style.display]="display ? 'block' : 'none'"
+  >
+  Lorem ipsum dolor sit amet.
+
+
+  <button
+    (click)="changeSizePopup($event)"
+  >
+    fontSize
+  </button>
+
+
+</h1>
+
+
+<button
+  (click)="toggleDisplay()"
+>
+  toggledispaly
+</button>
+
+<div>
+
+  <h2 [class]="statusClass">
+    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Exercitationem.
+  </h2>
+
+  <h3>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Autem beatae blanditiis corporis culpa, cumque deleniti dignissimos doloremque enim esse ex fugiat ipsum laudantium minus mollitia necessitatibus nostrum obcaecati officia pariatur quae quo ratione repudiandae rerum sed tenetur, ullam ut vel veniam.
+    <span [class]="statusClass"> Accusantium aliquam error </span>
+    est excepturi, exercitationem incidunt ipsum labore magni, minus nemo nobis quidem, velit voluptatem. Consectetur, libero, officiis.</h3>
+
+    <button
+      (click)="changeStatus('premium')">
+      PREMIUM
+    </button>
+
+    <button
+      (click)="changeStatus('exclusive')">
+      EXCLUSIVE
+    </button>
+
+    <button
+      (click)="changeStatus('elite')">
+      ELITE
+    </button>
+</div>
+
+
+
+
+

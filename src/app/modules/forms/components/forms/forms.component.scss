@@ -1,0 +1,23 @@
+:host{
+  display: flex;
+  flex-direction: row;
+  width: 90%;
+  min-height: 500px;
+  background-color: #f4bbbb;
+  color: black;
+  padding: 16px;
+  margin: 16px;
+}
+
+.wrapper-name{
+   border: #a80f8f solid 5px;
+  width: fit-content;
+  margin: 10px;
+  padding: 10px;
+}
+.wrapper-city{
+   border: #a80f8f solid 5px;
+  width: fit-content;
+  margin: 10px;
+  padding: 10px;
+}

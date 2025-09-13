@@ -1,0 +1,37 @@
+.carsArea{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-color: floralwhite;
+  border: black solid 2px;
+  min-height: 150px;
+  width: 1400px;
+  margin: 0 auto;
+  font-size: 15px;
+}
+.carsEvery{
+  border: black solid 1px;
+  background: #79eaea;
+  width: 250px;
+  padding: 5px;
+  margin: 5px;
+  border-radius: 10px;
+}
+.rules{
+  border: black solid 2px;
+
+}
+.offender{
+  border: #ba2552 solid 1px;
+  background: pink;
+
+}
+.GAS{
+  border: black solid 2px;
+  background: #c6c0ff;
+}
+.Electric{
+  border: black solid 2px;
+  background: #d6a321;
+}

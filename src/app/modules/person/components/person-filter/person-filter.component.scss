@@ -1,0 +1,22 @@
+:host{
+  display: block;
+}
+
+.wrapper{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  border: #2a34a5 2px solid;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: #a4e5ec;
+}
+
+.dropdown-list{
+  display: flex;
+  flex-direction: row;
+  gap: 120px;
+  padding: 20px;
+}

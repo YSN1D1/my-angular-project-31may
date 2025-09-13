@@ -1,0 +1,27 @@
+:host{
+  display: block;
+  background: #7474ec;
+  color: black;
+  border: solid 2px greenyellow;
+  width: fit-content;
+  margin: 15px;
+  padding: 10px;
+}
+
+.anyPlace{
+  font-size: 20px;
+  display: block;
+  width: 150px;
+  background: orchid;
+  border: solid 3px red;
+
+  padding: 20px;
+}
+.buttons{
+  display: flex;
+  flex-wrap: wrap;
+  width: 400px;
+  justify-content: space-between;
+  padding: 16px;
+  border: solid 2px blue;
+}

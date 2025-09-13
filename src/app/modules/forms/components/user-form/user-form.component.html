@@ -1,0 +1,26 @@
+<form class="user-form" [formGroup]="userForm">
+  <div class="form-item">
+    <label for="name">Имя</label>
+    <input id="name" type="text" formControlName="userName">
+  </div>
+  <div class="form-item">
+    <label for="age">Возраст</label>
+    <input id="age" type="number" formControlName="userAge">
+  </div>
+  <div class="form-item">
+    <label for="number">Номер</label>
+    <input id="number" type="text" formControlName="userNumber">
+  </div>
+  <button
+    (click)="saveUser()"
+    >
+    Сохранить
+  </button>
+</form>
+<div class="user-list">
+  <div class="user"
+    *ngFor="let user of userList"
+  >
+    {{user}}
+  </div>
+</div>

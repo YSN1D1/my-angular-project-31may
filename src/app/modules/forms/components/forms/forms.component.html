@@ -1,0 +1,47 @@
+<app-user-form></app-user-form>
+
+<div class="wrapper-name">
+  <input type="text" [formControl]="nameInput" placeholder="Введите имя" />
+
+  <button
+    (click)="saveName()"
+  >
+    Сохраните имя</button>
+
+
+  <div class="name-list">
+    <div class="name"
+      *ngFor="let name of nameList"
+      (click)="removeNameByValue(name)"
+    >
+        {{name}}
+    </div>
+  </div>
+</div>
+
+<div class="wrapper-city">
+  <input type="text" [formControl]="cityInput" placeholder="Введите имя" />
+
+  <button
+    (click)="saveCity()"
+  >
+    Сохраните имя</button>
+
+  <div class="city-list">
+    <div class="city"
+         *ngFor="let city of cityList"
+         (click)="removeCityByValue(city)"
+    >
+      {{city}}
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,73 @@
+<div
+
+
+  class="person">
+
+  <div class="common-info">
+    <h3>Общая информация</h3>
+    <div class="person-field bold"><span>id :</span> {{personCityCardData.id}}</div>
+    <div class="person-field bold"><span>Имя :</span> {{personCityCardData.name}} {{personCityCardData.surname}}</div>
+    <div class="person-field bold"><span>Возраст :</span> {{personCityCardData.age}}</div>
+    <div class="person-field bold"><span>Дата рождения :</span> {{personCityCardData.birthDate}}</div>
+    <div class="person-field bold"><span>NickName :</span> {{personCityCardData.username}}</div>
+    <div class="person-field bold"><span>Почта :</span> {{personCityCardData.email}}</div>
+    <div class="person-field bold"><span>Телефон :</span> {{personCityCardData.phone}}</div>
+    <div class="person-field bold"><span>Сайт :</span> {{personCityCardData.website}}</div>
+    <div class="person-field bold"><span>Доход :</span> {{personCityCardData.income}}</div>
+
+  </div>
+
+  <div class="adress"
+  >
+    <h3>Адрессная карта</h3>
+    <div class="person-field bold"><span>Страна :</span>{{personCityCardData.adreess.country}}</div>
+    <div class="person-field bold"><span>Город :</span>{{personCityCardData.adreess.city}}</div>
+    <div class="person-field bold"><span>Улица :</span>{{personCityCardData.adreess.street}}</div>
+    <div class="person-field bold"><span>Квартира :</span>{{personCityCardData.adreess.suite}}</div>
+    <div class="person-field bold"><span>Индекс :</span>{{personCityCardData.adreess.zipcode}}</div>
+  </div>
+
+  <div class="work-activity">
+    <h3>Опыт работы</h3>
+    <div
+      *ngFor="let job of personCityCardData.workActivity"
+      class="job">
+      <div class="person-field bold"><span>Компания :</span>{{job.companyName}}</div>
+      <div class="person-field bold"><span>Слоган :</span>{{job.catchPhrase}}</div>
+      <div class="person-field bold"><span>Сфера :</span>{{job.economicSector}}</div>
+
+    </div>
+  </div>
+
+  <div class="education-card">
+    <h3>Образование</h3>
+    <div
+      *ngFor="let education of personCityCardData.education"
+      class="education">
+      <div class="bold"><span>Уровень : </span>{{education.level}}</div>
+      <div class="bold"><span>Название : </span>{{education.name}}</div>
+    </div>
+  </div>
+
+  <div class="status">
+    <h3>Статус личности</h3>
+    <div class="bold person-field">
+      <span>Тип :</span>{{personCityCardData.economicActorStatus}}
+    </div>
+  </div>
+
+  <div class="family">
+    <h3>Семейное положение</h3>
+    <div class="bold person-field">
+      <span>Статус :</span>{{personCityCardData.familyStatus}}
+    </div>
+  </div>
+
+  <div class="subscription">
+    <h3>Подписка</h3>
+    <div class="person-field bold">
+      <span>Вид :</span>{{personCityCardData.subscribtionStatus}}
+    </div>
+  </div>
+
+</div>

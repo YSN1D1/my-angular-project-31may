@@ -1,0 +1,22 @@
+<p>cars works!</p>
+
+<div class="carsArea">
+<div
+  *ngFor="let cars of carsProperty"
+  class="carsEvery"
+  [class]="cars.status">
+  <div>Имя - {{cars.name}}</div>
+  <div>Возраст - {{cars.age}}</div>
+  <div>Машина - {{cars.brand}}</div>
+  <div>Мотор - {{cars.status}}</div>
+  <div class="rules">
+    Статус - {{showAgeForCars(cars)}}
+  </div>
+  <div
+    *ngIf="showOffenders(cars)"
+  class="offender">
+    ★ - Вы Нарушитель !!!
+
+  </div>
+</div>
+</div>
