@@ -1,19 +1,28 @@
 :host{
   display: flex;
-  border: #2a34a5 5px solid;
- }
-.user-form{
+  flex-direction: column;
+  }
+
+.user-card{
+  font-size: 10px;
   display: flex;
   flex-direction: column;
-  padding: 8px;
-  margin: 8px;
-  border: 3px solid #2a34a5;
-  height: fit-content;
-  row-gap: 6px;
-  background-color: #90ece6;
+  background: #7474ec;
+  border: #a80f8f solid 2px;
+  width: min-content;
+  row-gap: 10px;
 }
-.form-item{
+.input-item{
+  font-size: 15px;
   display: flex;
-  justify-content: space-between;
-  column-gap: 6px;
+  width: 60%;
+  margin: 5px;
+}
+
+.user-list{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: #15c8c8 solid 2px;
+  background: #9aff7e;
 }
