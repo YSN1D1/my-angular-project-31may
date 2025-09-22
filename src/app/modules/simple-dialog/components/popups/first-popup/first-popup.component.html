@@ -1,0 +1,18 @@
+
+<h3 mat-dialog-title>
+  {{data.title}}
+</h3>
+
+<mat-dialog-content>
+  <div> {{data.message}} </div>
+</mat-dialog-content>
+
+<mat-dialog-actions>
+
+  <button mat-flat-button
+    (click)="closePopup()"
+  >
+    Закрыть X
+  </button>
+
+</mat-dialog-actions>

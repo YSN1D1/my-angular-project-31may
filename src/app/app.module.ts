@@ -18,6 +18,8 @@ import {CarsComponent} from "./modules/simple-user/components/cars/cars.componen
 import {PersonModule} from "./modules/person/person.module";
 import {SharedModule} from "./shared-module/shared-module.module";
 import {FormsModule} from "./modules/forms/forms.module";
+import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+import {SimpleDialogModule} from "./modules/simple-dialog/simple-dialog.module";
 
 @NgModule({
   declarations: [
@@ -40,6 +42,8 @@ import {FormsModule} from "./modules/forms/forms.module";
     SimpleUserModule,
     PersonModule,
     FormsModule,
+    BrowserAnimationsModule,
+    SimpleDialogModule
   ],
   providers: [],
   bootstrap: [AppComponent]
