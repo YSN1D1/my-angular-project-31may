@@ -1,26 +1,41 @@
-<form class="user-form" [formGroup]="userForm">
+<form [formGroup]="userForm">
   <div class="form-item">
-    <label for="name">Имя</label>
-    <input id="name" type="text" formControlName="userName">
+    <input formControlName="userName" id="userName">
+    <label for="userName">Имя</label>
   </div>
+
   <div class="form-item">
-    <label for="age">Возраст</label>
-    <input id="age" type="number" formControlName="userAge">
+    <input formControlName="userPhone" id="userPhone">
+    <label for="userPhone">Телефон</label>
   </div>
+
   <div class="form-item">
-    <label for="number">Номер</label>
-    <input id="number" type="text" formControlName="userNumber">
+    <input formControlName="userAge" id="userAge">
+    <label for="userAge">Возраст</label>
   </div>
+
   <button
     (click)="saveUser()"
-    >
-    Сохранить
+  >
+    Сохранить пользователя
   </button>
 </form>
+
 <div class="user-list">
-  <div class="user"
-    *ngFor="let user of userList"
+  <h4>Список сохраненных</h4>
+
+  <div class="user-data"
+     *ngFor="let userData of userList"
   >
-    {{user}}
+    <div>{{ userData.userName }}</div>
+    <div>{{ userData.userPhone }}</div>
+    <div>{{ userData.userAge }}</div>
+
+    <button
+      (click)="deleteUser(userData)"
+    >
+      Удалить
+    </button>
   </div>
+
 </div>

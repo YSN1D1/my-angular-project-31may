@@ -1,19 +1,43 @@
-:host{
-  display: flex;
-  border: #2a34a5 5px solid;
- }
-.user-form{
+:host {
   display: flex;
   flex-direction: column;
+
+  background: #2c3e50;
+  border: #00bc06 solid 5px;
+
+  color: white;
   padding: 8px;
-  margin: 8px;
-  border: 3px solid #2a34a5;
-  height: fit-content;
-  row-gap: 6px;
-  background-color: #90ece6;
 }
-.form-item{
+
+form {
   display: flex;
-  justify-content: space-between;
-  column-gap: 6px;
+  flex-direction: column;
+  background: #060e84;
+  border: 3px solid #a64dff;
+  padding: 8px;
+  row-gap: 8px;
+}
+
+.form-item {
+  display: flex;
+  flex-direction: row;
+  column-gap: 8px;
+}
+
+.user-list {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+  justify-content: center;
+  align-items: center;
+}
+
+.user-data{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 100%;
+  border: white 1px solid;
+  background: #09509b;
+  padding: 4px;
 }

@@ -8,11 +8,13 @@ import {FormControl, FormGroup, Validators} from "@angular/forms";
 })
 export class UserFormComponent implements OnInit {
 
+  idCounter = 1
+
   userForm = new FormGroup({
-    userName: new FormControl('', [Validators.required]),
-    userAge: new FormControl('', [Validators.required]),
-    userNumber: new FormControl('', [Validators.required]),
-    id: new FormControl('', [Validators.required]),
+    userName: new FormControl(''),
+    userPhone: new FormControl(''),
+    userAge: new FormControl(0),
+    id: new FormControl(''),
   })
 
   userList: any = []
@@ -22,12 +24,21 @@ export class UserFormComponent implements OnInit {
   ngOnInit(): void {
   }
 
-  saveUser() {
-    const user=this.userForm.value;
-    if (user) {
-      this.userList.push(user);
-      this.userForm.reset();
+  saveUser(): void {
+    this.idCounter = this.idCounter + 1;
+
+    const formData = this.userForm.value;
+    formData.id = this.idCounter
+
+    this.userList.push(formData)
+    this.userForm.reset()
   }
+
+  deleteUser(userToDelete: any): void {
+
+    this.userList = this.userList.filter((user: any) => {
+      return user.id !== userToDelete.id
+    })
 
   }
 
