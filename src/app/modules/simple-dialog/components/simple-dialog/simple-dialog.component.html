@@ -5,8 +5,17 @@
 
   <div class="popup_list">
 
-    <button (click)="openFirstPopup()">
+    <button mat-raised-button
+            (click)="openFirstPopup()"
+    >
       First Popup
+    </button>
+
+    <button
+      mat-raised-button
+      (click)="openConfirmPopup()"
+    >
+      Подтвердить
     </button>
 
   </div>

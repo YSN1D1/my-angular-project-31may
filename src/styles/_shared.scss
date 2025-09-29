@@ -1,0 +1,48 @@
+.common-popup{
+
+  .mat-dialog-container {
+    padding: 0;
+    border-radius: 8px;
+    background: #e7f3fd;
+    color: black;
+    border: 2px solid #004180;
+    overflow: hidden;
+
+    .mat-dialog{
+      display: flex;
+      flex-direction: column;
+      background: #e7f3fd;
+      color: black;
+      border-radius: 8px;
+      border: 2px solid #004180;
+      overflow: hidden;
+    }
+
+    .mat-dialog-title {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      padding: 16px;
+      background: #c1e1ff;
+      border-bottom: 1px solid #004180;
+      margin: 0;
+    }
+
+    .mat-dialog-content {
+      padding: 16px;
+      margin: 0;
+    }
+
+    .mat-dialog-actions {
+      padding: 16px;
+      background: #c1e1ff;
+      border-top: 1px solid #004180;
+      margin: 0;
+    }
+
+    .mat-mini-fab{
+      background: #004180;
+      color: #fff;
+    }
+  }
+}

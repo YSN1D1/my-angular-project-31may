@@ -1,0 +1,25 @@
+
+
+<mat-dialog-content>
+  <div>
+    {{data.message}}
+  </div>
+</mat-dialog-content>
+
+<mat-dialog-actions>
+  <button
+    mat-flat-button
+    mat-dialog-close
+    (click)="confirm()"
+  >
+    Подтвердить
+  </button>
+
+  <button
+    mat-flat-button
+    mat-dialog-close
+    (click)="cancel()"
+  >
+    Отмена
+  </button>
+</mat-dialog-actions>
