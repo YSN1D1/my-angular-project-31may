@@ -1,0 +1,28 @@
+<mat-dialog-content>
+  <div>
+    {{data.message}}
+  </div>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Имя: </mat-label>
+
+    <input [formControl]="nameControl" matInput />
+  </mat-form-field>
+
+</mat-dialog-content>
+
+<mat-dialog-actions>
+  <button
+    mat-flat-button
+    (click)="saveName()"
+  >
+    Сохранить
+  </button>
+
+  <button
+    mat-flat-button
+    mat-dialog-close
+  >
+    Отмена
+  </button>
+</mat-dialog-actions>

@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import {MatDialog} from "@angular/material/dialog";
 import {FirstPopupComponent, IFirstPopupData} from "../popups/first-popup/first-popup.component";
 import {ConfirmPopupComponent, IConfirmPopupData} from "../popups/confirm-popup/confirm-popup.component";
+import {ISaveNamePopupData, SaveNamePopupComponent} from "../popups/save-name-popup/save-name-popup.component";
 
 @Component({
   selector: 'app-simple-dialog',
@@ -47,6 +48,22 @@ export class SimpleDialogComponent implements OnInit {
       })
       .afterClosed().subscribe(result => {
         console.log('ConfirmPopup закрылся', result);
+    })
+  }
+
+  openSaveNamePopup(): void {
+    const data: ISaveNamePopupData = {
+      message: "Введите и сохраните имя"
+    }
+
+    this.dialog
+       .open(SaveNamePopupComponent, {
+         data,
+         width: '700px',
+         panelClass: 'common-popup'
+       })
+       .afterClosed().subscribe(result => {
+         console.log(result)
     })
   }
 

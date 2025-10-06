@@ -15,7 +15,7 @@ export class ConfirmPopupComponent implements OnInit {
 
   constructor(
     private ref: MatDialogRef<ConfirmPopupComponent, undefined | 'confirmed' | "canceled">,
-    @Inject(MAT_DIALOG_DATA) public data: any,
+    @Inject(MAT_DIALOG_DATA) public data: IConfirmPopupData,
   ) { }
 
   ngOnInit(): void {
