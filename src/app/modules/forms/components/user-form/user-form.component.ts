@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import {FormControl, FormGroup, Validators} from "@angular/forms";
+import {UntypedFormControl, UntypedFormGroup, Validators} from "@angular/forms";
 
 @Component({
   selector: 'app-user-form',
@@ -8,11 +8,11 @@ import {FormControl, FormGroup, Validators} from "@angular/forms";
 })
 export class UserFormComponent implements OnInit {
 
-  userForm = new FormGroup({
-    userName: new FormControl('', [Validators.required]),
-    userAge: new FormControl('', [Validators.required]),
-    userNumber: new FormControl('', [Validators.required]),
-    id: new FormControl('', [Validators.required]),
+  userForm = new UntypedFormGroup({
+    userName: new UntypedFormControl('', [Validators.required]),
+    userAge: new UntypedFormControl('', [Validators.required]),
+    userNumber: new UntypedFormControl('', [Validators.required]),
+    id: new UntypedFormControl('', [Validators.required]),
   })
 
   userList: any = []

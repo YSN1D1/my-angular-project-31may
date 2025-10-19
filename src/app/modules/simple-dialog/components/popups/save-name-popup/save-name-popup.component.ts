@@ -1,6 +1,6 @@
 import {Component, Inject, inject, OnInit} from '@angular/core';
 import {MAT_DIALOG_DATA, MatDialogRef} from "@angular/material/dialog";
-import {FormControl, Validators} from "@angular/forms";
+import {UntypedFormControl, Validators} from "@angular/forms";
 
 export interface ISaveNamePopupData {
   message: string;
@@ -13,7 +13,7 @@ export interface ISaveNamePopupData {
 })
 export class SaveNamePopupComponent implements OnInit {
 
-  nameControl = new FormControl('', [Validators.required, Validators.minLength(3)]);
+  nameControl = new UntypedFormControl('', [Validators.required, Validators.minLength(3)]);
 
   constructor(
     private ref: MatDialogRef<SaveNamePopupComponent, undefined | string>,

@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import {FormControl} from "@angular/forms";
+import {UntypedFormControl} from "@angular/forms";
 
 @Component({
   selector: 'app-forms',
@@ -8,9 +8,9 @@ import {FormControl} from "@angular/forms";
 })
 export class FormsComponent implements OnInit {
 
-  nameInput = new FormControl('имя не указано')
+  nameInput = new UntypedFormControl('имя не указано')
 
-  cityInput = new FormControl('имя не указано')
+  cityInput = new UntypedFormControl('имя не указано')
 
 
   nameList:string[] = []
